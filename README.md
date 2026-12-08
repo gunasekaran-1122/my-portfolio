@@ -71,9 +71,12 @@ export const settings = {
 };
 ```
 
-### Add your résumé
+### Update your résumé
 
-Drop `resume.pdf` into `public/` and set `profile.resumeUrl = "/resume.pdf"`.
+The "Download Resume" button in the hero downloads `public/resume.pdf`.
+To update it, simply replace that file with your new PDF (keep the name
+`resume.pdf`) — no code changes are required. The saved file name is set by
+`profile.resumeFileName` in `content.js`.
 
 ---
 
@@ -123,6 +126,7 @@ public/
   favicon.svg
   profile.png          <- hero cut-out (PNG fallback)
   profile.webp         <- hero cut-out (preferred)
+  resume.pdf           <- replace this file to update the résumé
   projects/
     v2i.webp / .jpg    <- project card cover (WebP preferred, JPG fallback)
     videosaver.webp / .jpg

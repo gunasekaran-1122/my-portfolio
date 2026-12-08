@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Download } from "lucide-react";
 import { profile } from "../data/content";
 import { Sparkle } from "./ui";
 
@@ -30,7 +30,7 @@ export default function Hero() {
 
       <div className="shell grid items-center gap-12 pb-14 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10 lg:pb-20">
         {/* ---------------- Copy ---------------- */}
-        <div className="relative z-10 max-w-[520px]">
+        <div className="relative z-10 max-w-[560px]">
           <motion.h1
             {...fade(0.08)}
             className="font-display text-[clamp(1.95rem,3.3vw,2.65rem)] font-bold leading-[1.08] tracking-[-0.035em]"
@@ -56,6 +56,16 @@ export default function Hero() {
             <a href="#contact" className="btn btn-ghost">
               Contact Me
             </a>
+            {profile.resumeUrl ? (
+              <a
+                href={profile.resumeUrl}
+                download={profile.resumeFileName || ""}
+                className="btn btn-ghost w-full sm:w-auto"
+              >
+                <Download size={15} strokeWidth={2.4} />
+                Download Resume
+              </a>
+            ) : null}
           </motion.div>
 
           <motion.div {...fade(0.34)} className="mt-11 flex items-center gap-3">

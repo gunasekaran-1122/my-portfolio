@@ -29,9 +29,11 @@ export const profile = {
   availability: "Open to Opportunities",
 
   /* ---- Links (leave "" to hide a link) --------------------------- */
-  resumeUrl: "", // e.g. "/resume.pdf" (drop the file in /public)
+  /* Resume lives at public/resume.pdf — replace that file to update it. */
+  resumeUrl: "/resume.pdf",
+  resumeFileName: "Guna-Sekaran-R-Resume.pdf",
   socials: {
-    github: "https://github.com/josephguna426-beep",
+    github: "https://github.com/gunasekaran-1122",
     linkedin: "https://www.linkedin.com/in/guna-11-22-r",
     twitter: "",
   },
@@ -125,7 +127,7 @@ export const skills = {
       index: "03",
       title: "Frontend, AI & Tools",
       subtitle: "Shipping complete products",
-      items: ["React", "HTML", "CSS", "Bootstrap", "PyTorch", "LangChain", "Git", "Postman"],
+      items: ["React", "HTML", "CSS", "Bootstrap", "PyTorch", "LangChain", "RAG", "Git", "Postman"],
     },
   ],
 };
@@ -170,7 +172,7 @@ export const projects = {
       description:
         "An AI-powered studio that turns product videos into ready-to-post teaser images. OpenCV analyses the best frames, BiRefNet and PyTorch cut the product out, and prompt-based backgrounds are generated — with FastAPI, React, Celery and Redis handling uploads and asynchronous jobs.",
       tech: ["Python", "FastAPI", "React", "OpenCV", "PyTorch", "BiRefNet", "Celery", "Redis"],
-      github: "https://github.com/josephguna426-beep",
+      github: "https://github.com/gunasekaran-1122/v2i-video-to-image-teaser-studio",
       live: "",
     },
     {
@@ -186,7 +188,7 @@ export const projects = {
       description:
         "A full-stack downloader for YouTube and Instagram with MP3 extraction. It includes email-OTP signup, JWT authentication and role-based access, video previews, live download progress with cancellation, searchable history, CSV/Excel/PDF exports and an admin analytics dashboard.",
       tech: ["Python", "Django", "DRF", "React", "PostgreSQL", "JWT", "yt-dlp", "FFmpeg"],
-      github: "https://github.com/josephguna426-beep",
+      github: "https://github.com/gunasekaran-1122/video-saver",
       live: "",
     },
   ],
@@ -235,9 +237,9 @@ export const contact = {
       key: "github",
       title: "GitHub",
       description: "Explore my code and projects",
-      value: "github.com/josephguna426-beep",
+      value: "github.com/gunasekaran-1122",
       action: "Visit GitHub",
-      href: "https://github.com/josephguna426-beep",
+      href: "https://github.com/gunasekaran-1122",
     },
     {
       key: "linkedin",

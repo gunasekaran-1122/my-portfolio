@@ -10,28 +10,23 @@ things still to add.
 - **Email:** gunarobertkennedy@gmail.com
 - **Phone:** +91 63832 09535
 - **Location:** Chennai, Tamil Nadu
-- **GitHub:** https://github.com/josephguna426-beep
+- **GitHub:** https://github.com/gunasekaran-1122
 - **LinkedIn:** https://www.linkedin.com/in/guna-11-22-r — contact card + mobile menu
 - **Experience:** Python Full Stack Developer Intern, Uniq Technologies, Feb 2026 – Present
 - **Education:** B.Sc. Computer Science, Loyola College, Chennai, 2020 – 2023
 - **Skills:** backend, databases/security, frontend/AI/tools
 - **Projects:** V2I Teaser Studio (team project) + VideoSaver (personal project),
-  both with real screenshot covers in `public/projects/`
+  both with real screenshot covers in `public/projects/` and their own repo links:
+  - V2I: https://github.com/gunasekaran-1122/v2i-video-to-image-teaser-studio
+  - VideoSaver: https://github.com/gunasekaran-1122/video-saver
 - **Hero photo:** your cut-out is live — `public/profile.webp` (fast path) with
   `public/profile.png` as fallback. To swap it later, replace both files.
+- **Résumé:** `public/resume.pdf` with a "Download Resume" button in the hero.
+  Replace that one file to update the PDF — no code changes needed.
 
 ## Still needed
 
-### 1. Project repo links (optional)
-
-Both project cards currently point to your GitHub profile. Send the exact
-repository URLs (V2I and/or VideoSaver) when the repos are public and I'll
-point each card at the right one. If V2I stays private, no change needed.
-
-### 2. Résumé PDF (optional)
-
-Drop `resume.pdf` into `public/` and set `profile.resumeUrl = "/resume.pdf"`
-in `src/data/content.js` if you want a download button added.
+Nothing — all CV details, links and assets are in place.
 
 ---
 
